@@ -1,5 +1,4 @@
 import { useNavigate } from "react-router-dom";
-
 function UserTable({ users, sortUsers }) {
   const navigate = useNavigate();
 
@@ -31,5 +30,4 @@ function UserTable({ users, sortUsers }) {
     </table>
   );
 }
-
 export default UserTable;
